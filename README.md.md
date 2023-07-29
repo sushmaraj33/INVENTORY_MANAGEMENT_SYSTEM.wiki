@@ -1,0 +1,1 @@
+Welcome to the INVENTORY_MANAGEMENT_SYSTEM wiki!
